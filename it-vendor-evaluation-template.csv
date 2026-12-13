@@ -1,0 +1,11 @@
+vendor_id,vendor,category,product_service,evaluated_by,evaluation_date,price_score,quality_score,support_score,delivery_score,security_score,status,recommendation,note
+V-001,Sample: Vendor Alpha,Hardware,Sample: office laptops,Sample: IT Manager,2026-12-02,4,5,4,4,3,Shortlisted,Shortlist,"Sample: strong quality, security score needs a written data-handling answer."
+V-002,Sample: Vendor Beta,Hardware,Sample: office laptops,Sample: IT Manager,2026-12-02,5,3,2,3,3,Evaluated,Reject,"Sample: cheapest price, but support scored 2 — no out-of-hours help in writing."
+V-003,Sample: Vendor Gamma,Software,Sample: antivirus licences,Sample: IT Support,2026-12-03,3,4,5,5,4,Selected,Select,"Sample: selected — best support and delivery, price acceptable."
+V-004,Sample: Vendor Delta,Network,Sample: network switches,Sample: Network Admin,2026-12-04,4,4,3,2,4,Evaluated,Undecided,Sample: delivery scored 2 — last order arrived a week late.
+V-005,Sample: Vendor Epsilon,Service,Sample: printer maintenance,Sample: Admin,2026-12-05,2,4,4,4,3,Evaluated,Shortlist,"Sample: price scored 2 — high renewal cost, check the contract terms."
+V-006,Sample: Vendor Zeta,Software,Sample: backup software,Sample: IT Support,2026-12-06,4,5,5,4,5,Shortlisted,Shortlist,Sample: strongest security score of the group — ask for the data-handling policy in writing.
+V-007,Sample: Vendor Eta,Hardware,Sample: desktop computers,Sample: Team Lead,2026-12-07,3,3,3,3,,Evaluated,Undecided,Sample: security not scored — vendor has not answered the data questions yet.
+V-008,Sample: Vendor Theta,Service,Sample: cloud storage,Sample: IT Manager,2026-12-08,5,4,4,5,2,Evaluated,Reject,Sample: security scored 2 — no written breach procedure. Do not select on price alone.
+V-009,Sample: Vendor Iota,Network,Sample: wireless access points,Sample: Network Admin,2026-12-09,4,4,4,4,4,Shortlisted,Shortlist,"Sample: even scores across all five points — steady, no weak point."
+V-010,Sample: Vendor Kappa,Hardware,Sample: projectors,Sample: Team Lead,2026-12-10,1,2,3,2,3,Rejected,Reject,"Sample: rejected — price and quality both low, and no demonstration offered."

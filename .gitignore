@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local copies of the template with real data — never commit real vendor names, account numbers, prices, staff names, or contact details
+*-real.csv
+*-private.csv
+
+# Generated outputs
+evaluation-summary.txt
